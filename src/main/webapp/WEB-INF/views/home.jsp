@@ -26,7 +26,7 @@
 		<li>PathVariable로 데이터를 돌려받는 방식</li>
 		<li><a href="/temp8/hello/123">temp8으로 값 전송</a></li>
 		<li><a href="/temp9/hello/123">temp9으로 값 전송</a></li>
-		<li><a href="/temp810/hello/123">temp10으로 값 전송</a></li>
+		<li><a href="/temp10/hello/123">temp10으로 값 전송</a></li>
 	</ul>
 	
 </body>
